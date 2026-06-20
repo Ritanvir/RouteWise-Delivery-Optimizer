@@ -1,0 +1,8 @@
+id,name,x,y,demand,serviceMinutes,dueMinute
+DEPOT,Warehouse,0.0,0.0,0,0,999
+S1,Retail Hub A,2.0,4.0,4,8,70
+S2,Pharmacy Drop,5.0,3.0,3,6,65
+S3,Grocery Pickup,1.0,2.0,5,10,50
+S4,Office Tower,8.0,8.0,8,12,130
+S5,Clinic Supply,6.0,6.0,4,8,105
+S6,Bookstore,3.0,8.0,2,5,95
